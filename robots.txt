@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dharmeshtal85-blip.github.io/sitemap.xml
+Sitemap: https://dharmeshtal85-blip.github.io/playpost/sitemap_index.xml
+Sitemap: https://dharmeshtal85-blip.github.io/milepost-game/sitemap.xml
